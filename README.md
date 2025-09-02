@@ -1,7 +1,14 @@
-## Hi there 👋
+<h1>Hi, I'm Jaray! 
+
+<h2>👨‍💻 IT Projects:</h2>
+
+<h2> 📄 Certifications:</h2>
+
+<h2> 🤳 Connect with me:</h2>
+[linkedin]: https://www.linkedin.com/in/jaray-marrero-a4b753324/
 
 <!--
-**Jaray21/Jaray21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**jaray21/jaray21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
