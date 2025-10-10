@@ -7,6 +7,7 @@
   - [osTicket: Post-Installation Configuration](https://github.com/Jaray21/osTicket-Post-Install)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/Jaray21/osTicket-Lifecycle-Example)
 - <b>Microsoft Azure</b>
+  - [Creating Resource Groups and Virtual Machines](
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/Jaray21/Configuring-Active-Directory)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/Jaray21/Azure-NSGs-and-protocols-)
 
